@@ -2,6 +2,8 @@
 (function(){
 var P=function(f,id,d,bm,en,tag,t){return{f:f,id:id,d:d,bm:bm,en:en,tag:tag,t:t}};
 var A={
+r1:P('assets/gallery/tecc2-sudut-pintu.webp','','','Ruang TECC 2.0: sudut pintu keluar dan meja heksagon','TECC 2.0: exit-door corner and hexagonal tables','pend','2'),
+r2:P('assets/gallery/tecc2-zon-komputer.webp','','','Ruang TECC 2.0: zon komputer dan susun atur kolaboratif','TECC 2.0: computer zone and collaborative layout','pend','2'),
 s1:P('assets/gallery/tecc2-sesi-1.webp','E10','21 Jan 2026','Taklimat TECC 2.0, pandangan lebar bilik','TECC 2.0 briefing, wide view of the room','ok','2'),
 tk:P('assets/lampiran/taklimat-tecc20-21jan2026-a.webp','E10','21 Jan 2026','Taklimat TECC 2.0, paparan slaid dari dekat','TECC 2.0 briefing, close view of the slides','ok','2'),
 rg:P('assets/gallery/tecc2-ruang.webp','E59','','Susun atur meja kolaboratif TECC 2.0','TECC 2.0 collaborative table layout','ok','2'),
@@ -75,8 +77,8 @@ d5:P('assets/activity/c3-bipd-kamera-360.webp','','29 Apr 2026','Lawatan BIPD: d
 d6:P('assets/activity/c3-bipd-lawatan-makmal-2.webp','','29 Apr 2026','Lawatan BIPD: delegasi di makmal dan ruang pameran pencapaian','BIPD visit: the delegation in the lab and achievements display area','pend',''),
 d7:P('assets/activity/c3-bipd-skrin-dewan.webp','','29 Apr 2026','Lawatan BIPD: paparan eLearning POLIPD pada skrin interaktif di dewan','BIPD visit: the POLIPD eLearning platform on the interactive screen in the hall','pend','')};
 var M={t2:[],
-t4:[A.b1,A.b3,A.b4,A.jg,A.b2,A.b5,A.d1,A.d2,A.d3,A.d4,A.d5,A.d6,A.d7,A.jd,A.jo,A.rl,A.ro,A.rk,A.ra,A.k5,A.k3,A.k1,A.k6,A.k4,A.k2],
-home:[A.i1,A.i2,A.i5,A.i4,A.i6,A.i7,A.i8],
+t4:[A.b1,A.b3,A.b4,A.jg,A.b2,A.b5,A.d1,A.d2,A.d3,A.d4,A.d5,A.d6,A.d7,A.jd,A.jo,A.rl,A.ro,A.rk,A.ra,A.k5,A.k3,A.k1,A.k6,A.k4,A.k2,A.f1,A.f2,A.f4,A.f3],
+home:[A.r1,A.r2,A.i1,A.i2,A.i5,A.i4,A.i6,A.i7,A.i8],
 arc:[A.pm,A.p2,A.p3,A.t1,A.t2,A.t3,A.t4,A.v1,A.v2,A.v3,A.v4,A.v5,A.a5,A.a4],
 lamp:[]};
 var page=(location.pathname.split('/').pop()||'index.html').replace('.html','');
